@@ -1,12 +1,12 @@
 <div align="center">
 
-<h1>HunchQQ</h1>
+<h1>HunchQQ · Solana devnet markets</h1>
 
-**Parimutuel prediction markets on Solana — bet Yes/No, settle on-chain, trust no one.**
+**Follow a prediction market from a wallet-signed entry to a proportional payout in a Rust and Anchor devnet demo.**
 
-An Anchor (Rust) program holds every pool in a PDA-owned SPL vault, resolves markets on-chain, and pays winners
-proportionally. A Next.js frontend handles wallet-signed bets, and an idempotent indexer turns program events into
-a live activity feed and leaderboard.
+[Payout logic](programs/hunchqq/src/instructions/claim_winnings.rs) · [Program tests](tests/hunchqq.ts) · [Architecture](docs/ARCHITECTURE.md)
+
+An Anchor program holds test tokens in a program-controlled vault. The Next.js client signs transactions through the connected wallet.
 
 <p>
 <a href="https://github.com/0xMudit/hunch-prediction-market/actions/workflows/ci.yml"><img src="https://github.com/0xMudit/hunch-prediction-market/actions/workflows/ci.yml/badge.svg" alt="CI status" /></a>
